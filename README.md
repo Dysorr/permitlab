@@ -227,7 +227,7 @@ After seeding, open `/login` and enter a seeded account's username and the
 password you supplied through its environment variable. The `/portal` interface
 shows only available courses, course assignments, and readable submissions.
 The interface reads actual JSON API responses and provides permitted
-create/edit/delete or grade/feedback actions. Its sign-out button revokes the session.
+create/edit/delete or grade//feedback actions. Its sign-out button revokes the session.
 Graded student work is read-only; instructors cannot edit student text.
 Server-rendered forms remain available when JavaScript is disabled and use
 the same authorization and mutation services. API failures keep unsaved drafts;
